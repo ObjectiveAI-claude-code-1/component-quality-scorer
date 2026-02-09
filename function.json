@@ -1,6 +1,6 @@
 {
   "type": "vector.function",
-  "description": "Evaluate the quality of each component in a startup pitch. Returns a vector of scores where the i-th score represents the quality of the i-th component. Scores range from 0 (weak/harmful component) to 1 (strong/valuable component). Evaluates value proposition contribution, execution quality, coherence with other components, and evidence strength. Output length dynamically matches the number of input components.",
+  "description": "Evaluate the quality of each component in a startup pitch. Returns a vector of normalized scores representing relative quality. Evaluates value proposition, execution, coherence, evidence strength, and additive value. Output length dynamically matches input components.",
   "input_schema": {
     "type": "object",
     "description": "Input containing a startup idea with multiple components to evaluate for quality",
